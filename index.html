@@ -145,8 +145,6 @@
 
   /* Vision */
   .vision { padding: 170px 0; text-align: center; overflow: hidden; background: radial-gradient(50% 60% at 50% 50%, rgba(109,74,255,.20), transparent 70%), var(--bg2); border-top: 1px solid rgba(255,255,255,.06); border-bottom: 1px solid rgba(255,255,255,.06); }
-  .rings { position: absolute; left: 50%; top: 50%; width: 1500px; height: 1500px; transform: translate(-50%,-50%); pointer-events: none; border-radius: 50%;
-    background: repeating-radial-gradient(circle, transparent 0 119px, rgba(185,173,255,.24) 119px 120.5px); -webkit-mask-image: radial-gradient(circle, transparent 18%, #000 34%, transparent 68%); mask-image: radial-gradient(circle, transparent 18%, #000 34%, transparent 68%); }
   .vision .wrap { position: relative; }
   .vision .eyebrow::after { content: ""; width: 22px; height: 1px; background: linear-gradient(270deg, transparent, var(--lilac)); }
   .vision h2 { font-size: 64px; line-height: 1.04; max-width: 940px; margin: 0 auto; letter-spacing: -.045em; }
@@ -217,7 +215,7 @@
     .shot { margin-top: 48px; } .bezel { padding: 6px; border-radius: 22px; } .hm-fit { border-radius: 17px !important; }
     .live { flex-direction: column; align-items: flex-start; padding: 30px 26px; margin-top: 48px; } .live h3 { font-size: 26px; } .live p { font-size: 16px; }
     .cols3 { margin-top: 34px; } .cols3 > div { padding: 14px 14px 26px; }
-    .vision p { font-size: 17px; } .rings { width: 1000px; height: 1000px; }
+    .vision p { font-size: 17px; }
     .person { padding: 18px 20px; gap: 16px; } .person .mono { width: 48px; height: 48px; font-size: 16px; } .person b { font-size: 18px; }
     .closing-wrap { padding: 0 10px 10px; } .closing { border-radius: 28px; padding: 90px 20px 84px; }
     .foot-top, .foot-bottom { flex-direction: column; gap: 18px; } .foot-links { flex-wrap: wrap; gap: 18px; }
@@ -532,7 +530,6 @@
   </section>
 
   <section class="vision">
-    <div class="rings" aria-hidden="true"></div>
     <div class="wrap">
       <div class="eyebrow rv">Where this is going</div>
       <h2 class="rv">The internet is moving from apps you navigate to <em class="s">agents that do the work.</em></h2>
