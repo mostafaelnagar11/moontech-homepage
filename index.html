@@ -260,6 +260,13 @@
   .reels figure { position: relative; aspect-ratio: 9 / 15; border-radius: 16px; overflow: hidden; background: #15132c; border: 1px solid rgba(255,255,255,.1); }
   .reels video { width: 100%; height: 100%; object-fit: cover; display: block; }
   .reels figcaption { position: absolute; left: 8px; top: 8px; font-size: 11.5px; font-weight: 600; padding: 4px 9px; border-radius: 8px; background: rgba(10,10,24,.55); backdrop-filter: blur(6px); }
+  .backed { padding: 8px 0 72px; text-align: center; }
+  .backed .eyebrow { justify-content: center; }
+  .backers { list-style: none; margin: 22px auto 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; max-width: 880px; }
+  .backers li { flex: 0 1 190px; height: 72px; display: grid; place-items: center; border-radius: 16px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.09); }
+  .backers li img { max-height: 30px; max-width: 70%; opacity: .78; }
+  .backers li.slot { border-style: dashed; color: rgba(255,255,255,.32); font-size: 13px; letter-spacing: .02em; }
+  @media (max-width: 640px) { .backed { padding: 0 0 52px; } .backers { gap: 10px; } .backers li { flex: 0 1 calc(50% - 5px); height: 60px; } }
   .why-cta { display: flex; justify-content: center; margin-top: 48px; }
   .cols3.two { grid-template-columns: repeat(2, 1fr); } .cols3.two h3 { min-height: 0; }
   .travel { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 34px; max-width: 900px; margin: 72px auto 0; padding: 22px 34px 22px 22px; text-align: left; }
@@ -423,8 +430,8 @@
             <figure><video src="assets/creators/mt94.mp4" poster="assets/creators/mt94.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><figcaption>Makeup</figcaption></figure>
             <figure><video src="assets/creators/mt108.mp4" poster="assets/creators/mt108.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><figcaption>Beauty</figcaption></figure>
           </div>
-          <h3>Creators are the influencers people already follow</h3>
-          <p>They show a product their own way, and every order is counted by their code in the brand’s store.</p>
+          <h3>Creators turn trusted recommendations into sales</h3>
+          <p>They showcase products in their own authentic style, with every sale generated through their unique code tracked directly in the brand’s online store.</p>
         </div>
         <div class="card glass rv" style="--d:.08s">
           <div class="viz" aria-hidden="true"><svg viewBox="0 0 320 130">
@@ -457,6 +464,18 @@
       <div class="why-cta rv">
         <a class="btn btn-primary" href="https://heymoon.ai/" target="_blank" rel="noopener">Try HeyMoon <span class="ext">↗</span></a>
       </div>
+    </div>
+  </section>
+
+  <section class="backed" id="backed">
+    <div class="wrap rv">
+      <div class="eyebrow">Backed by</div>
+      <ul class="backers" aria-label="MoonTech investors">
+        <li class="slot">Investor logo</li>
+        <li class="slot">Investor logo</li>
+        <li class="slot">Investor logo</li>
+        <li class="slot">Investor logo</li>
+      </ul>
     </div>
   </section>
 
