@@ -92,16 +92,16 @@
 
   /* Why now */
   .why { padding: 72px 0 130px; }
-  .bento { display: grid; grid-template-columns: 1.3fr 1fr; grid-template-rows: 1fr 1fr; gap: 18px; margin-top: 48px; }
+  .bento { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 48px; }
   .card { padding: 22px; display: flex; flex-direction: column; gap: 12px; justify-content: flex-end; min-height: 200px; }
   .card:not(.stat) h3, .card:not(.stat) p { padding: 0 12px; } .card:not(.stat) { padding-bottom: 30px; }
   .card h3 { font-size: 23px; line-height: 1.2; letter-spacing: -.03em; font-weight: 600; }
   .card p { font-size: 16px; max-width: 400px; }
-  .card.stat { grid-row: span 2; justify-content: flex-start; overflow: hidden; padding: 38px;
+  .card.stat { justify-content: flex-start; overflow: hidden; padding: 38px;
     background: radial-gradient(90% 70% at 100% 100%, rgba(109,74,255,.38), transparent 70%), linear-gradient(180deg, #131033, #0a0920); }
   .stat-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: auto 0; padding: 18px 0; }
-  .card .big { font-size: 148px; font-weight: 700; letter-spacing: -.07em; line-height: .9; background: linear-gradient(180deg, #fff 20%, #a99bff); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .06em; }
-  .ring { width: 190px; height: 190px; flex: none; filter: drop-shadow(0 0 22px rgba(125,92,255,.55)); }
+  .card .big { font-size: 108px; font-weight: 700; letter-spacing: -.07em; line-height: .9; background: linear-gradient(180deg, #fff 20%, #a99bff); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .06em; }
+  .ring { width: 136px; height: 136px; flex: none; filter: drop-shadow(0 0 22px rgba(125,92,255,.55)); }
   .card.stat p { font-size: 18px; color: #d5d6e6; max-width: 430px; }
   .card .src { font-size: 13px; color: var(--muted); padding-top: 10px; }
   .card .src a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,.3); transition: color .2s; }
@@ -216,7 +216,7 @@
 
   @media (max-width: 1000px) {
     .hero h1 { font-size: 72px; } h2 { font-size: 40px; } .vision h2, .closing h2 { font-size: 48px; }
-    .card .big { font-size: 116px; } .ring { width: 150px; height: 150px; }
+    .card .big { font-size: 96px; } .ring { width: 118px; height: 118px; }
     .meet-top, .company-grid { gap: 44px; }
   }
   @media (max-width: 760px) {
@@ -242,7 +242,7 @@
     .bento, .cols3, .meet-top, .company-grid { grid-template-columns: 1fr; }
     .bento { grid-template-rows: none; margin-top: 34px; } .card { padding: 14px 14px 26px; min-height: 0; } .card.stat { padding: 26px; min-height: 0; }
     .card.stat { grid-row: auto; } .stat-row { padding: 22px 0; }
-    .card .big { font-size: 92px; } .ring { width: 104px; height: 104px; }
+    .card .big { font-size: 72px; } .ring { width: 84px; height: 84px; }
     .card h3, .cols3 h3 { font-size: 20px; min-height: 0; } .card.stat p { font-size: 16px; }
     .meet-top { gap: 34px; } .meet .lede, .company p.lede { font-size: 16px; }
     .row b { min-width: 0; } .row { grid-template-columns: 1fr; gap: 6px; padding: 20px 4px; } .row:hover { padding-left: 4px; } .row b { font-size: 19px; }
@@ -254,75 +254,85 @@
     .closing-wrap { padding: 0 10px 10px; } .closing { border-radius: 28px; padding: 90px 20px 84px; }
     .foot-top, .foot-bottom { flex-direction: column; gap: 18px; } .foot-links { flex-wrap: wrap; gap: 18px; }
   }
-  /* HeyMoon flow mock (coded copy of the heymoon.ai store check, generic store) */
-  .hm-fit { position: relative; z-index: 1; width: 100%; aspect-ratio: 1000 / 625; border-radius: 23px; overflow: hidden; }
-  .hm { position: absolute; left: 0; top: 0; width: 1000px; height: 625px; transform-origin: 0 0; font-family: Inter, system-ui, sans-serif; color: #17151f; letter-spacing: -.005em;
-    background:
-      radial-gradient(38% 30% at 50% 0%, rgba(196,181,253,.55), transparent 70%),
-      radial-gradient(30% 34% at 96% 2%, rgba(249,190,226,.65), transparent 70%),
-      radial-gradient(26% 30% at 2% 100%, rgba(233,213,255,.45), transparent 70%),
-      #f8f7fb; }
-  .hm * { box-sizing: border-box; }
-  .hm .dots { display: inline-grid; grid-template-columns: repeat(5, 1fr); gap: 1.2px; }
-  .hm .dots i { width: 1.6px; height: 1.6px; border-radius: 50%; background: currentColor; display: block; }
-  .hm-brand { position: absolute; left: 14px; top: 10px; display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; letter-spacing: -.02em; color: #17151f; }
-  .hm-brand b { color: #5b3fd0; font-weight: 600; }
-  .hm-steps { position: absolute; left: 50%; top: 9px; transform: translateX(-50%); display: flex; align-items: center; gap: 7px; height: 29px; padding: 0 6px; border-radius: 999px; background: rgba(255,255,255,.72); border: 1px solid rgba(23,21,31,.06); font-size: 8.4px; color: #4b4858; white-space: nowrap; }
-  .hm-step { display: flex; align-items: center; gap: 6px; padding: 3px 7px 3px 3px; border-radius: 999px; }
-  .hm-step .n { width: 15px; height: 15px; border-radius: 50%; display: grid; place-items: center; font-size: 7.2px; font-weight: 600; color: #4b4858; background: #f2f1f6; }
-  .hm-step.done .n { background: #2fa64a; color: #fff; }
-  .hm-step.on { background: #fff; box-shadow: 0 1px 4px rgba(23,21,31,.10); color: #17151f; font-weight: 500; }
-  .hm-step.on .n { background: #7c4ee4; color: #fff; }
-  .hm-sep { width: 10px; height: 1px; background: #cfcbe0; }
-  .hm-sep.g { background: #8fd3a0; }
-  .hm-user { position: absolute; right: 262px; top: 45px; height: 31px; padding: 0 11px; border-radius: 14px; background: #f1f0f6; display: flex; align-items: center; font-size: 10px; color: #17151f; }
-  .hm-agent { position: absolute; left: 261px; top: 97px; display: flex; align-items: center; gap: 8px; font-size: 10px; color: #17151f; }
-  .hm-av { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: radial-gradient(circle at 35% 30%, #b06be8, #6a3fc9); box-shadow: 0 2px 6px rgba(106,63,201,.35); }
-  .hm-card { position: absolute; left: 289px; top: 130px; width: 450px; height: 470px; border-radius: 16px; background: #fff; border: 1px solid #ece9f3; box-shadow: 0 6px 24px rgba(40,30,80,.06); padding: 13px 13px 0; }
-  .hm-head { display: flex; align-items: center; gap: 10px; }
-  .hm-tile { width: 33px; height: 33px; border-radius: 9px; background: linear-gradient(140deg, #efeafd, #dcd3fa); border: 1px solid #e6e1f7; display: grid; place-items: center; color: #6a3fc9; }
-  .hm-name { font-size: 12px; font-weight: 600; line-height: 1.2; }
-  .hm-url { font-size: 8.4px; color: #6f6c7c; margin-top: 2px; }
-  .hm-btn { margin-left: auto; height: 23px; padding: 0 10px; border-radius: 999px; border: 1px solid #e4e1ec; font-size: 8.4px; font-weight: 500; display: flex; align-items: center; background: #fff; }
-  .hm-elig { margin-top: 12px; border-radius: 17px; padding: 14px 14px 13px; border: 1px solid #cfe8d3; background: linear-gradient(160deg, #e2f3e5 0%, #eef8f0 55%, #f6fbf6 100%); }
-  .hm-elig-top { display: flex; gap: 11px; }
-  .hm-seal { width: 39px; height: 39px; border-radius: 10px; flex: none; display: grid; place-items: center; background: linear-gradient(160deg, #3dbb57, #23913b); box-shadow: 0 4px 10px rgba(35,145,59,.30); }
-  .hm-eyebrow { font-size: 7.4px; letter-spacing: .14em; font-weight: 600; color: #2d8a3e; }
-  .hm-eyebrow span { letter-spacing: 0; font-weight: 400; color: #7a7887; margin-left: 4px; }
-  .hm-elig h5 { font-size: 17px; font-weight: 700; letter-spacing: -.03em; margin: 3px 0 4px; }
-  .hm-elig p { font-size: 9.5px; color: #57546a; line-height: 1.3; margin: 0; }
-  .hm-checks { margin-top: 12px; background: #fff; border-radius: 12px; border: 1px solid #e3efe5; padding: 4px 11px 10px; }
-  .hm-row { display: flex; align-items: center; gap: 8px; height: 33px; font-size: 9.6px; }
-  .hm-row + .hm-row { border-top: 1px solid #eeedf2; }
-  .hm-tick { width: 17px; height: 17px; border-radius: 50%; background: #2fa64a; display: grid; place-items: center; flex: none; }
-  .hm-row .r { margin-left: auto; font-size: 8.2px; color: #4b4858; }
-  .hm-row .big { margin-left: auto; font-size: 11.5px; font-weight: 600; letter-spacing: -.01em; }
-  .hm-scale { position: relative; margin: 12px 0 0 25px; height: 30px; }
-  .hm-scale .track { position: absolute; left: 0; right: 0; top: 10px; height: 6px; border-radius: 3px; background: #edecf3; }
-  .hm-scale .fill { position: absolute; left: 0; top: 10px; height: 6px; border-radius: 3px; width: 53.7%; background: linear-gradient(90deg, #8ccf93, #2fa64a); }
-  .hm-scale .knob { position: absolute; top: 8px; left: calc(53.7% - 5px); width: 10px; height: 10px; border-radius: 50%; background: #2fa64a; border: 2px solid #fff; box-shadow: 0 0 0 1px #2fa64a; }
-  .hm-scale .min { position: absolute; left: 23.3%; top: 6px; width: 1.4px; height: 14px; background: #26232f; }
-  .hm-scale .minl { position: absolute; left: 23.3%; top: -6px; transform: translateX(-50%); font-size: 7.2px; color: #4b4858; white-space: nowrap; }
-  .hm-scale .ax { position: absolute; top: 22px; font-size: 6.8px; color: #7a7887; }
-  .hm-how { display: inline-flex; margin-top: 11px; height: 19px; align-items: center; padding: 0 8px; border-radius: 999px; background: #fff; border: 1px solid #e6e3ef; font-size: 7.4px; color: #5b3fd0; font-weight: 500; }
-  .hm-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
-  .hm-mini { border: 1px solid #ecebf1; border-radius: 12px; padding: 11px 12px; height: 104px; }
-  .hm-mini-top { display: flex; align-items: center; gap: 7px; font-size: 8.4px; color: #3c3948; }
-  .hm-ic { width: 18px; height: 18px; border-radius: 5px; background: #f3f2f8; display: grid; place-items: center; color: #5b3fd0; }
-  .hm-ev { margin-left: auto; font-size: 7.4px; color: #5b3fd0; background: #f1eefc; border-radius: 999px; padding: 3px 7px; font-weight: 500; }
-  .hm-mini .txt { margin-top: 13px; font-size: 10.6px; font-weight: 500; line-height: 1.45; }
-  .hm-price { margin-top: 13px; display: flex; align-items: baseline; gap: 5px; }
-  .hm-price b { font-size: 17px; font-weight: 600; letter-spacing: -.02em; }
-  .hm-price span { font-size: 8.4px; color: #57546a; }
-  .hm-pbar { position: relative; margin-top: 9px; height: 5px; border-radius: 3px; background: linear-gradient(90deg, #e3dcfb, #7c4ee4 45%, #e87dc0); }
-  .hm-pbar i { position: absolute; top: -2.5px; left: calc(30% - 5px); width: 10px; height: 10px; border-radius: 50%; background: #4b2fbf; border: 2px solid #fff; box-shadow: 0 0 0 1px #4b2fbf; }
-  .hm-pax { display: flex; justify-content: space-between; margin-top: 6px; font-size: 7.4px; color: #6f6c7c; }
-  .hm-fade { position: absolute; left: 0; right: 0; top: 524px; height: 16px; background: linear-gradient(rgba(248,247,251,0), #f8f7fb); }
-  .hm-bottom { position: absolute; left: 0; right: 0; top: 538px; height: 87px; background: #f8f7fb; }
-  .hm-chips { position: absolute; left: 250px; top: 546px; display: flex; gap: 4px; }
-  .hm-chips span { height: 21px; padding: 0 10px; border-radius: 999px; background: #fff; border: 1px solid #e4e1ec; font-size: 8.4px; font-weight: 500; display: flex; align-items: center; }
-  .hm-input { position: absolute; left: 250px; top: 573px; width: 500px; height: 41px; border-radius: 20px; background: #fff; border: 1px solid #e8e6ee; display: flex; align-items: center; padding: 0 7px 0 14px; font-size: 10px; color: #8a8797; }
-  .hm-send { margin-left: auto; width: 25px; height: 25px; border-radius: 50%; background: #f1f0f5; display: grid; place-items: center; color: #4b4858; }
+  /* Phill 12 Dec: creators card, moved CTA, two-card Decide row, travel card */
+  .card.creators { justify-content: flex-start; }
+  .reels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+  .reels figure { position: relative; aspect-ratio: 9 / 15; border-radius: 16px; overflow: hidden; background: #15132c; border: 1px solid rgba(255,255,255,.1); }
+  .reels video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .reels figcaption { position: absolute; left: 8px; top: 8px; font-size: 11.5px; font-weight: 600; padding: 4px 9px; border-radius: 8px; background: rgba(10,10,24,.55); backdrop-filter: blur(6px); }
+  .why-cta { display: flex; justify-content: center; margin-top: 48px; }
+  .cols3.two { grid-template-columns: repeat(2, 1fr); } .cols3.two h3 { min-height: 0; }
+  .travel { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 34px; max-width: 900px; margin: 72px auto 0; padding: 22px 34px 22px 22px; text-align: left; }
+  .travel .viz { height: auto; aspect-ratio: 320 / 150; margin: 0; border-radius: 18px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07); }
+  .travel .viz svg { display: block; width: 100%; height: 100%; }
+  .travel h3 { font-size: 24px; font-weight: 600; letter-spacing: -.03em; line-height: 1.2; }
+  .vision .travel p { margin: 12px 0 0; max-width: none; font-size: 16px; text-wrap: pretty; }
+  .track img.dk { height: 24px; }
+  .br-m { display: none; }
+  @media (max-width: 760px) {
+    .reels { gap: 7px; } .reels figure { border-radius: 12px; } .reels figcaption { font-size: 10px; left: 6px; top: 6px; padding: 3px 7px; }
+    .why-cta { margin-top: 34px; }
+    .travel { grid-template-columns: 1fr; gap: 18px; margin-top: 48px; padding: 14px 14px 26px; } .travel > div:last-child { padding: 0 8px; } .travel h3 { font-size: 21px; }
+    .track img.dk { height: 18px; }
+    .br-m { display: inline; } .br-d { display: none; }
+  }
+  /* HeyMoon sample run (coded copy of the module on heymoon.ai) */
+  .sr { position: relative; z-index: 1; border-radius: 23px; overflow: hidden; background: #fff; color: #17151f; font-family: Inter, system-ui, sans-serif; letter-spacing: -.005em; }
+  .sr * { box-sizing: border-box; }
+  .sr-bar { display: flex; align-items: center; gap: 18px; height: 50px; padding: 0 18px; border-bottom: 1px solid #ecebf1; font-size: 12.5px; }
+  .sr-site { display: flex; align-items: center; gap: 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+  .sr-now { flex: 1; text-align: center; color: #6f6c7c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sr-now b { color: #17151f; font-weight: 500; }
+  .sr-count, .sr-time { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; color: #6f6c7c; white-space: nowrap; }
+  .sr-time b { font-size: 17px; color: #17151f; font-weight: 600; margin-left: 4px; letter-spacing: -.02em; }
+  .sr-body { display: grid; grid-template-columns: 1.55fr 1fr; height: 470px; }
+  .sr-list { padding: 10px 12px; overflow: hidden; }
+  .sr-gh { display: flex; align-items: center; gap: 10px; height: 38px; padding: 0 10px; font-size: 13px; font-weight: 500; }
+  .sr-gh .c { margin-left: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; color: #6f6c7c; font-weight: 400; }
+  .sr-grp + .sr-grp { border-top: 1px solid #ecebf1; margin-top: 4px; padding-top: 4px; }
+  .sr-rows { overflow: hidden; transition: max-height .6s ease; }
+  .sr-grp.closed .sr-rows { max-height: 0 !important; }
+  .sr-row { display: grid; grid-template-columns: 18px 128px 1fr; align-items: center; gap: 8px; height: 37px; padding: 0 10px; border-radius: 9px; font-size: 13px; color: #9a97a6; transition: background .3s, color .3s; }
+  .sr-row .ag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; }
+  .sr-row .tx { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sr-row.on { background: #f3f0fc; color: #5b3fd0; }
+  .sr-row.on .tx::after { content: "…"; }
+  .sr-row.done { color: #17151f; } .sr-row.done .ag { color: #6f6c7c; }
+  .sr-ic { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid #dcdae4; }
+  .sr-row.on .sr-ic { border: 1.5px dashed #7c4ee4; animation: srspin 1.4s linear infinite; }
+  .sr-row.done .sr-ic, .sr-gh .sr-ic.ok { border: 0; border-radius: 0; background: radial-gradient(circle, #3c3948 1.1px, transparent 1.4px) 0 0 / 4.6px 4.6px; }
+  @keyframes srspin { to { transform: rotate(360deg); } }
+  .sr-side { position: relative; background: #f4f2fb; padding: 34px 30px; display: flex; flex-direction: column; justify-content: center; }
+  .sr-store, .sr-plan { background: #fff; border-radius: 14px; box-shadow: 0 10px 30px -12px rgba(40,30,80,.22), 0 0 0 1px rgba(40,30,80,.05); }
+  .sr-store { padding: 12px 14px 16px; }
+  .sr-sh { display: flex; align-items: center; gap: 7px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid #f0eff4; color: #3c3948; }
+  .sr-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .sr-chips span { font-size: 11px; padding: 4px 8px; border-radius: 6px; background: #efebfc; color: #4b3a99; animation: srin .4s ease both; }
+  @keyframes srin { from { opacity: 0; transform: translateY(4px); } }
+  .sr-skel { display: grid; gap: 7px; margin-top: 8px; } .sr-skel i { display: block; height: 12px; border-radius: 4px; background: #efeef3; }
+  .sr-plan { display: none; padding: 6px 14px; }
+  .sr-ph { display: flex; justify-content: space-between; align-items: center; height: 40px; font-size: 12px; }
+  .sr-g { font-size: 10.5px; padding: 3px 8px; border-radius: 999px; background: #e3f5e7; color: #23843a; font-weight: 500; }
+  .sr-pr { display: flex; justify-content: space-between; align-items: center; height: 40px; border-top: 1px solid #f0eff4; font-size: 12px; color: #6f6c7c; }
+  .sr-pr b { color: #17151f; font-weight: 600; } .sr-pay { font-size: 22px; letter-spacing: -.03em; }
+  .sr-av { display: flex; } .sr-av i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #fff; margin-left: -6px; background: #8f7af0; } .sr-av i:nth-child(2) { background: #6d4aff; } .sr-av i:nth-child(3) { background: #3b2a9e; }
+  .sr .sk { position: relative; color: transparent !important; background: transparent; }
+  .sr .sk::after { content: ""; position: absolute; right: 0; top: 50%; width: 70px; height: 10px; margin-top: -5px; border-radius: 4px; background: #efeef3; }
+  .sr .sr-ph b.sk::after { left: 0; right: auto; width: 90px; } .sr .sr-av.sk i { opacity: 0; }
+  .sr-checks { display: grid; gap: 6px; margin-top: 12px; padding: 0 4px; }
+  .sr-checks div { display: flex; gap: 7px; font-size: 11.5px; color: #3c3948; animation: srin .4s ease both; }
+  .sr-checks div::before { content: "✓"; color: #2fa64a; font-weight: 700; }
+  .sr-again { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); font-size: 12px; font-weight: 500; padding: 7px 14px; border-radius: 999px; background: #17151f; color: #fff; opacity: 0; transition: opacity .4s; cursor: pointer; }
+  .sr.phase2 .sr-store { display: none; } .sr.phase2 .sr-plan { display: block; }
+  .sr.end .sr-again { opacity: 1; }
+  @media (max-width: 760px) {
+    .sr { border-radius: 17px; }
+    .sr-bar { gap: 10px; padding: 0 14px; height: 44px; } .sr-now { display: none; } .sr-site { flex: 1; }
+    .sr-body { grid-template-columns: 1fr; height: auto; }
+    .sr-list { height: 392px; padding: 8px 6px; } .sr-count, .sr-tl { display: none; }
+    .sr-row { grid-template-columns: 16px 1fr; height: 34px; font-size: 12.5px; } .sr-row .ag { display: none; }
+    .sr-side { padding: 22px 18px 74px; min-height: 330px; justify-content: flex-start; }
+  }
 </style>
 </head>
 <body>
@@ -336,7 +346,7 @@
       <a href="https://moontech.co/careers">Careers</a>
       <a href="https://moontech.co/ar/" lang="ar">العربية</a>
     </div>
-    <a class="btn btn-primary" href="https://heymoon.ai/en" target="_blank" rel="noopener">Get your plan</a>
+    <a class="btn btn-primary" href="https://heymoon.ai/" target="_blank" rel="noopener">Try HeyMoon</a>
   </nav>
 </header>
 
@@ -351,11 +361,10 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <h1 class="rv">People buy from<br>people they <em class="s">trust.</em> <span class="h1-sub">MoonTech is the AI company behind HeyMoon, the creator commerce agent for Saudi Arabia and the UAE</span></h1>
-      <p class="sub rv" style="--d:.08s">HeyMoon is the agent that turns creator trust into sales. It decides what to sell, who should sell it and where the money goes, then works to a sales target, not views. Making traditional influencer marketing platforms and agencies obsolete.</p>
+      <h1 class="rv">The agentic layer <br class="br-m">for<br class="br-d"> <em class="s">Social Commerce</em> <span class="h1-sub">MoonTech is the AI company behind HeyMoon, the creator commerce agent for Saudi Arabia and the UAE</span></h1>
+      <p class="sub rv" style="--d:.08s">HeyMoon connects to your store, understands your brand, products and audience, matches you with the right creators, manages campaigns and tracks sales and ROI.</p>
       <div class="ctas rv" style="--d:.16s">
-        <a class="btn btn-primary" href="https://heymoon.ai/en" target="_blank" rel="noopener">Get your plan at heymoon.ai <span class="ext">↗</span></a>
-        <a class="btn btn-ghost" href="#heymoon">How HeyMoon works</a>
+        <a class="btn btn-primary" href="#heymoon">How HeyMoon works <span class="ext">↓</span></a>
       </div>
     </div>
     <div class="orbit">
@@ -364,6 +373,7 @@
       <div class="wrap logos rv" style="--d:.3s">
         <div class="marquee">
           <div class="track">
+          <img src="assets/live/dkny.svg" class="dk" alt="DKNY">
           <img src="assets/live/logo5.png" alt="Golden Scent">
           <img src="assets/live/logo9.png" alt="YaHala">
           <img src="assets/live/logo3.png" alt="Wafeq">
@@ -373,6 +383,7 @@
           <img src="assets/live/logo2.png" alt="Smallable">
           <img src="assets/live/logo6.png" class="sq" alt="Hype">
           <img src="assets/live/logo4.png" alt="LC50">
+          <img aria-hidden="true" src="assets/live/dkny.svg" class="dk" alt="">
           <img aria-hidden="true" src="assets/live/logo5.png" alt="">
           <img aria-hidden="true" src="assets/live/logo9.png" alt="">
           <img aria-hidden="true" src="assets/live/logo3.png" alt="">
@@ -406,6 +417,15 @@
           <p>of consumers surveyed in Saudi Arabia and the UAE bought something through social media in the past year.</p>
           <div class="src"><a href="https://www.deloitte.com/middle-east/en/about/press-room/deloitte-digital-consumer-trends-2025-report-reveals-ai-adoption-surge-social-commerce-boom-and-changing-digital-behaviors-in-the-uaeand-ksa.html" target="_blank" rel="noopener">Deloitte Middle East, Digital Consumer Trends 2025</a> · 2,000 consumers aged 18–50</div>
         </div>
+        <div class="card creators glass rv" style="--d:.08s">
+          <div class="reels">
+            <figure><video src="assets/creators/mt37.mp4" poster="assets/creators/mt37.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><figcaption>Unboxing</figcaption></figure>
+            <figure><video src="assets/creators/mt94.mp4" poster="assets/creators/mt94.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><figcaption>Makeup</figcaption></figure>
+            <figure><video src="assets/creators/mt108.mp4" poster="assets/creators/mt108.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><figcaption>Beauty</figcaption></figure>
+          </div>
+          <h3>Creators are the influencers people already follow</h3>
+          <p>They show a product their own way, and every order is counted by their code in the brand’s store.</p>
+        </div>
         <div class="card glass rv" style="--d:.08s">
           <div class="viz" aria-hidden="true"><svg viewBox="0 0 320 130">
   <path d="M62 65h16M122 65h16M182 65h16M242 65h16" stroke="#b9adff" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="2 4" stroke-linecap="round"/>
@@ -434,6 +454,9 @@
           <p>Brands pay for reach and views, and rarely learn which creator drove a sale, so nothing they spend makes the next decision better.</p>
         </div>
       </div>
+      <div class="why-cta rv">
+        <a class="btn btn-primary" href="https://heymoon.ai/" target="_blank" rel="noopener">Get your plan at heymoon.ai <span class="ext">↗</span></a>
+      </div>
     </div>
   </section>
 
@@ -458,64 +481,34 @@
 
       <figure class="shot rv">
         <div class="bezel">
-        <div class="hm-fit" role="img" aria-label="HeyMoon reading a sample store, yourstore.com: it confirms the store qualifies, then reads the catalogue and prices">
-          <div class="hm" aria-hidden="true">
-            <div class="hm-steps">
-              <div class="hm-step done"><span class="n"><svg width="9" height="9" viewBox="0 0 12 12"><path d="M2.5 6.2l2.3 2.3 4.7-4.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Your store</div><span class="hm-sep g"></span>
-              <div class="hm-step on"><span class="n">2</span>Sign in</div><span class="hm-sep"></span>
-              <div class="hm-step"><span class="n">3</span>Your plan</div><span class="hm-sep"></span>
-              <div class="hm-step"><span class="n">4</span>Phase 1</div><span class="hm-sep"></span>
-              <div class="hm-step"><span class="n">5</span>Set up</div>
+        <div class="sr" id="sr" role="img" aria-label="A sample run on yourstore.com: four HeyMoon agents read the store in 15 seconds, then five agents build a priced plan">
+          <div class="sr-bar" aria-hidden="true">
+            <span class="sr-site"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/></svg>yourstore.com</span>
+            <span class="sr-now"><b>MoonShot AI</b> · <span>Opening yourstore.com</span></span>
+            <span class="sr-count">0/9</span>
+            <span class="sr-time"><span class="sr-tl">Reading</span> <b>0.0s</b></span>
+          </div>
+          <div class="sr-body" aria-hidden="true">
+            <div class="sr-list"></div>
+            <div class="sr-side">
+              <div class="sr-store">
+                <div class="sr-sh"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.3 3 14.7 0 18M12 3c-3 3.3-3 14.7 0 18"/></svg>yourstore.com</div>
+                <div class="sr-chips"></div>
+                <div class="sr-skel"><i style="width:72%"></i><i style="width:88%"></i><i style="width:60%"></i><i style="width:80%"></i><i style="width:52%"></i></div>
+              </div>
+              <div class="sr-plan">
+                <div class="sr-ph"><b class="sk">Phase 1 · Warm-up</b><span class="sr-g sk">Guaranteed</span></div>
+                <div class="sr-pr"><span>You pay</span><b class="sr-pay sk">$1,000</b></div>
+                <div class="sr-pr"><span>Markets</span><b class="sr-mk sk">UAE, KSA, Kuwait</b></div>
+                <div class="sr-pr"><span>Creators</span><span class="sr-av sk"><i></i><i></i><i></i></span></div>
+              </div>
+              <div class="sr-checks"></div>
+              <div class="sr-again">Run it again</div>
             </div>
-            <div class="hm-user">yourstore.com</div>
-            <div class="hm-agent"><span class="hm-av"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span>On it. Reading yourstore.com now, give me about 15 seconds.</div>
-            <div class="hm-card">
-              <div class="hm-head">
-                <span class="hm-tile"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-5h4v5"/></svg></span>
-                <div><div class="hm-name">Your Store</div><div class="hm-url">yourstore.com</div></div>
-                <span class="hm-btn">See everything</span>
-              </div>
-              <div class="hm-elig">
-                <div class="hm-elig-top">
-                  <span class="hm-seal"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.2 1.6 2.7-.2 1 2.5 2.4 1.3-.4 2.7 1.3 2.4-1.9 2 .1 2.7-2.6.8-1.4 2.3-2.7-.5L12 22l-2.2-1.6-2.7.5-1.4-2.3-2.6-.8.1-2.7-1.9-2 1.3-2.4-.4-2.7 2.4-1.3 1-2.5 2.7.2z" fill="#fff"/><path d="M8.3 12.2l2.4 2.4 5-5" fill="none" stroke="#2a9a42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                  <div>
-                    <div class="hm-eyebrow">ELIGIBILITY CHECK<span>· MoonScore AI</span></div>
-                    <h5>You qualify for a guarantee.</h5>
-                    <p>About 41,000 visitors a month, well above the minimum.</p>
-                  </div>
-                </div>
-                <div class="hm-checks">
-                  <div class="hm-row"><span class="hm-tick"><svg width="9" height="9" viewBox="0 0 12 12"><path d="M2.5 6.2l2.3 2.3 4.7-4.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>An online store with a checkout<span class="r">yourstore.com</span></div>
-                  <div class="hm-row"><span class="hm-tick"><svg width="9" height="9" viewBox="0 0 12 12"><path d="M2.5 6.2l2.3 2.3 4.7-4.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Monthly unique visitors<span class="big">41,000</span></div>
-                  <div class="hm-scale">
-                    <span class="minl">Minimum 5,000</span>
-                    <span class="track"></span><span class="fill"></span><span class="min"></span><span class="knob"></span>
-                    <span class="ax" style="left:0">1K</span><span class="ax" style="left:33.3%">10K</span><span class="ax" style="left:66.6%">100K</span><span class="ax" style="right:0">1M</span>
-                  </div>
-                </div>
-                <span class="hm-how">How this was checked · 1</span>
-              </div>
-              <div class="hm-two">
-                <div class="hm-mini">
-                  <div class="hm-mini-top"><span class="hm-ic"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9l4 3 4-3"/></svg></span>Catalogue<span class="hm-ev">Evidence · 2</span></div>
-                  <div class="txt">Skincare and colour cosmetics, own label</div>
-                </div>
-                <div class="hm-mini">
-                  <div class="hm-mini-top"><span class="hm-ic"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.3"/></svg></span>Prices<span class="hm-ev">Evidence · 1</span></div>
-                  <div class="hm-price"><b>165</b><span>AED median</span></div>
-                  <div class="hm-pbar"><i></i></div>
-                  <div class="hm-pax"><span>89 AED</span><span>340 AED</span></div>
-                </div>
-              </div>
-            </div>
-            <div class="hm-fade"></div>
-            <div class="hm-bottom"></div>
-            <div class="hm-chips"><span>Looks right</span><span>Something’s off</span></div>
-            <div class="hm-input">Type your answer<span class="hm-send"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span></div>
           </div>
         </div>
         </div>
-        <figcaption>HeyMoon on a sample store: it checks the store, reads the catalogue and prices, then builds the plan.</figcaption>
+        <figcaption>A sample run on yourstore.com: four agents read the store in 15 seconds, then five agents build the plan.</figcaption>
       </figure>
 
       <div class="live rv">
@@ -523,7 +516,7 @@
           <h3><span class="pulse" aria-hidden="true"></span>HeyMoon is live.</h3>
           <p>Brands sign up at heymoon.ai, paste a store link and get a priced plan. <a class="ar" href="https://heymoon.ai/" target="_blank" rel="noopener" lang="ar" dir="rtl">ابدأ خطتك على هاي مون</a></p>
         </div>
-        <a class="btn btn-white" href="https://heymoon.ai/en" target="_blank" rel="noopener">See your plan at heymoon.ai</a>
+        <a class="btn btn-white" href="https://heymoon.ai/" target="_blank" rel="noopener">See your plan at heymoon.ai</a>
       </div>
     </div>
   </section>
@@ -532,8 +525,8 @@
     <div class="wrap">
       <div class="eyebrow rv">What makes HeyMoon different</div>
       <h2 class="rv">Built to make decisions, not just introductions</h2>
-      <p class="lede rv" style="--d:.06s">Influencer marketing platforms and agencies find creators and leave the rest to you. HeyMoon is not another one of them.</p>
-      <div class="cols3">
+      <p class="lede rv" style="--d:.06s">Influencer marketing platforms and agencies find creators and leave the rest to you. HeyMoon makes these traditional methods obsolete.</p>
+      <div class="cols3 two">
         <div class="glass rv">
           <div class="viz" aria-hidden="true"><svg viewBox="0 0 320 130">
   <g stroke="rgba(255,255,255,.06)"><path d="M20 108h280M20 83h280M20 58h280"/></g>
@@ -554,18 +547,6 @@
           <h3>HeyMoon learns from every campaign</h3>
           <p>It records which creator, product, format, offer and spend produced sales in each market, then uses that to plan the next campaign.</p>
         </div>
-        <div class="glass rv" style="--d:.16s">
-          <div class="viz" aria-hidden="true"><svg viewBox="0 0 320 130">
-  <rect width="320" height="130" fill="url(#vd)" mask="url(#vmask)"/>
-  <path d="M100.0 41.9L105.7 42.8L107.9 41.1L113.0 38.3L115.6 35.5L110.5 29.9L121.7 26.2L127.7 27.7L136.0 32.2L149.8 42.8L159.3 43.4L163.5 37.8L166.3 38.3L168.6 40.9L166.1 41.9L167.2 43.9L168.6 46.5L171.2 51.8L174.9 55.1L177.7 57.0L177.9 59.6L177.4 63.0L180.9 67.8L180.7 63.5L182.0 60.5L183.5 59.8L185.1 61.8L185.1 66.3L183.7 68.6L185.1 70.6L190.2 70.8L195.3 71.4L199.3 69.5L203.9 65.0L207.6 61.3L209.3 58.6L209.8 60.7L209.3 63.5L210.6 69.1L213.7 72.3L220.9 74.0L227.0 80.1L224.4 86.5L220.4 92.1L216.7 99.9L212.7 100.5L209.1 105.9L203.9 107.8L197.9 111.1L192.7 113.0L187.1 99.9L172.3 102.2L167.7 104.4L161.6 111.5L158.4 109.8L153.3 109.4L149.3 108.9L143.1 108.3L142.1 112.8L140.0 114.5L137.5 108.3L131.9 101.0L129.3 95.4L123.7 89.8L121.2 85.9L120.1 78.6L115.6 71.4L111.4 66.3L108.4 60.7L103.3 53.4L100.2 49.0L98.2 49.0z" fill="#b9adff" fill-opacity=".13" stroke="#b9adff" stroke-opacity=".55" stroke-width=".9" stroke-linejoin="round"/>
-  <circle cx="179.7" cy="60.5" r="1.2" fill="#b9adff" fill-opacity=".7"/>
-  <g fill="none" stroke="url(#vg)" stroke-width="1.5" stroke-linecap="round" stroke-opacity=".85"><path d="M160 68C130 14 70 12 36 34"/><path d="M160 68C120 70 80 92 58 108"/><path d="M160 68C190 14 250 12 288 36"/><path d="M160 68C205 66 250 90 274 108"/></g>
-  <g fill="#d9d2ff"><circle cx="36" cy="34" r="3.5"/><circle cx="58" cy="108" r="3.5"/><circle cx="288" cy="36" r="3.5"/><circle cx="274" cy="108" r="3.5"/></g>
-  <circle cx="160" cy="68" r="15" fill="url(#vr)"/><circle cx="160" cy="68" r="7.5" fill="none" stroke="#b9adff" stroke-opacity=".6"/><circle cx="160" cy="68" r="3.6" fill="#fff"/>
-</svg></div>
-          <h3>Built in the Gulf, made to travel</h3>
-          <p>HeyMoon began in Saudi Arabia and the UAE with brands that also sell globally. The creator network is local; the decision-making works in any market.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -575,6 +556,20 @@
       <div class="eyebrow rv">Where this is going</div>
       <h2 class="rv">The internet is moving from apps you navigate to <em class="s">agents that do the work.</em></h2>
       <p class="rv" style="--d:.1s">MoonTech is building for an internet where the right product reaches you through someone you trust. HeyMoon is how brands will sell there.</p>
+      <div class="travel glass rv" style="--d:.16s">
+        <div class="viz" aria-hidden="true"><svg viewBox="0 0 320 130">
+  <rect width="320" height="130" fill="url(#vd)" mask="url(#vmask)"/>
+  <path d="M100.0 41.9L105.7 42.8L107.9 41.1L113.0 38.3L115.6 35.5L110.5 29.9L121.7 26.2L127.7 27.7L136.0 32.2L149.8 42.8L159.3 43.4L163.5 37.8L166.3 38.3L168.6 40.9L166.1 41.9L167.2 43.9L168.6 46.5L171.2 51.8L174.9 55.1L177.7 57.0L177.9 59.6L177.4 63.0L180.9 67.8L180.7 63.5L182.0 60.5L183.5 59.8L185.1 61.8L185.1 66.3L183.7 68.6L185.1 70.6L190.2 70.8L195.3 71.4L199.3 69.5L203.9 65.0L207.6 61.3L209.3 58.6L209.8 60.7L209.3 63.5L210.6 69.1L213.7 72.3L220.9 74.0L227.0 80.1L224.4 86.5L220.4 92.1L216.7 99.9L212.7 100.5L209.1 105.9L203.9 107.8L197.9 111.1L192.7 113.0L187.1 99.9L172.3 102.2L167.7 104.4L161.6 111.5L158.4 109.8L153.3 109.4L149.3 108.9L143.1 108.3L142.1 112.8L140.0 114.5L137.5 108.3L131.9 101.0L129.3 95.4L123.7 89.8L121.2 85.9L120.1 78.6L115.6 71.4L111.4 66.3L108.4 60.7L103.3 53.4L100.2 49.0L98.2 49.0z" fill="#b9adff" fill-opacity=".13" stroke="#b9adff" stroke-opacity=".55" stroke-width=".9" stroke-linejoin="round"/>
+  <circle cx="179.7" cy="60.5" r="1.2" fill="#b9adff" fill-opacity=".7"/>
+  <g fill="none" stroke="url(#vg)" stroke-width="1.5" stroke-linecap="round" stroke-opacity=".85"><path d="M160 68C130 14 70 12 36 34"/><path d="M160 68C120 70 80 92 58 108"/><path d="M160 68C190 14 250 12 288 36"/><path d="M160 68C205 66 250 90 274 108"/></g>
+  <g fill="#d9d2ff"><circle cx="36" cy="34" r="3.5"/><circle cx="58" cy="108" r="3.5"/><circle cx="288" cy="36" r="3.5"/><circle cx="274" cy="108" r="3.5"/></g>
+  <circle cx="160" cy="68" r="15" fill="url(#vr)"/><circle cx="160" cy="68" r="7.5" fill="none" stroke="#b9adff" stroke-opacity=".6"/><circle cx="160" cy="68" r="3.6" fill="#fff"/>
+</svg></div>
+        <div>
+          <h3>Built in the Gulf, made to travel</h3>
+          <p>HeyMoon began in Saudi Arabia and the UAE with brands that also sell globally. The creator network is local; the decision-making works in any market.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -618,7 +613,7 @@
   <div class="closing-wrap">
     <section class="closing rv">
       <h2>Paste your store link. See your plan and price before you pay.</h2>
-      <a class="btn btn-white" href="https://heymoon.ai/en" target="_blank" rel="noopener">Get your plan at heymoon.ai</a>
+      <a class="btn btn-white" href="https://heymoon.ai/" target="_blank" rel="noopener">Get your plan at heymoon.ai</a>
     </section>
   </div>
 </main>
@@ -629,7 +624,7 @@
       <a class="logo" href="/" aria-label="MoonTech home"><img src="assets/moontech-logo.svg" alt="MoonTech"></a>
       <p>MoonTech is the AI company behind HeyMoon, the agent that turns creator trust into sales.</p>
     </div>
-    <div class="foot-links"><a href="#heymoon">HeyMoon</a><a href="#company">Company</a><a href="#company">Team</a><a href="https://moontech.co/careers">Careers</a><a href="https://moontech.co/influencers">For creators</a><a href="https://heymoon.ai/en" target="_blank" rel="noopener">heymoon.ai</a></div>
+    <div class="foot-links"><a href="#heymoon">HeyMoon</a><a href="#company">Company</a><a href="#company">Team</a><a href="https://moontech.co/careers">Careers</a><a href="https://moontech.co/influencers">For creators</a><a href="https://heymoon.ai/" target="_blank" rel="noopener">heymoon.ai</a></div>
   </div>
   <div class="foot-guides">
     <span>Guides and markets</span>
@@ -642,18 +637,80 @@
 </footer>
 
 <script>
-  // Scale the HeyMoon mock to its frame. On narrow screens, crop to the middle column.
+  // HeyMoon sample run: four agents read the store, five build the plan (copy of the heymoon.ai module).
   (function () {
-    const fit = document.querySelector('.hm-fit'), hm = fit && fit.querySelector('.hm');
-    if (!fit) return;
-    function size() {
-      const w = fit.clientWidth, narrow = w < 600;
-      const cropX = narrow ? 238 : 0, cropW = narrow ? 524 : 1000;
-      fit.style.aspectRatio = cropW + ' / 625';
-      const k = w / cropW;
-      hm.style.transform = 'scale(' + k + ') translateX(' + (-cropX) + 'px)';
+    const sr = document.getElementById('sr'); if (!sr) return;
+    const G = [
+      { t: 'Four agents read your store', n: 'Reading', rows: [
+        ['MoonShot AI', 'Reading the homepage', 'Name and positioning'],
+        ['MoonShot AI', 'Walking the navigation and the designer index', 'What you actually sell'],
+        ['MoonMatch AI', 'Following the footer links to live profiles', 'Your own channels and their reach'],
+        ['MoonShot AI', 'Sampling 60 product pages', 'Price band and median order value'],
+        ['MoonWriter AI', 'Counting the words your store repeats', 'The register a creator has to match'],
+        ['MoonShot AI', 'Checking delivery promises and currencies', 'Markets, ranked by how you serve them'],
+        ['MoonShot AI', 'Ranking by shelf position and restocks', 'The products worth putting behind creators'],
+        ['MoonShot AI', 'Reading last year’s campaign pages', 'When your demand peaks'],
+        ['MoonScore AI', 'Checking traffic against the guarantee floor', 'Whether HeyMoon can guarantee sales']] },
+      { t: 'Five agents on your plan', rows: [
+        ['MoonShot AI', 'Setting the campaign goals and the markets to run in', 'The markets Phase 1 runs in'],
+        ['MoonMatch AI', 'Reading your audience off your own channels', 'Who the creators will be talking to'],
+        ['MoonMatch AI', 'Matching creators whose audience is in your markets', 'The creators who fit your brand'],
+        ['MoonSearch AI', 'Vetting every match for brand and fraud risk', 'Competitors excluded, overlaps declared'],
+        ['MoonScore AI', 'Sizing the warm-up crew against the $1,000 Phase 1 budget', 'Who the warm-up briefs, and the sales HeyMoon guarantees'],
+        ['MoonWriter AI', 'Drafting the brief from your own product copy', 'What every creator must say, and must not say'],
+        ['MoonScore AI', 'Laying out Phases 2 and 3 behind the warm-up', 'The whole campaign: three phases, one at a time']] }];
+    const $ = q => sr.querySelector(q), list = $('.sr-list'), chips = $('.sr-chips'), checks = $('.sr-checks');
+    const nowA = $('.sr-now b'), nowT = $('.sr-now span'), count = $('.sr-count'), tl = $('.sr-tl'), tv = $('.sr-time b');
+    const dot = '<span class="sr-ic"></span>';
+    list.innerHTML = G.map((g, gi) => '<div class="sr-grp' + (gi ? ' closed' : '') + '"><div class="sr-gh"><span class="sr-ic"></span>' + g.t + '<span class="c">0/' + g.rows.length + '</span></div><div class="sr-rows" style="max-height:' + g.rows.length * 37 + 'px">' +
+      g.rows.map(r => '<div class="sr-row">' + dot + '<span class="ag">' + r[0] + '</span><span class="tx">' + r[1] + '</span></div>').join('') + '</div></div>').join('');
+    const grps = [...list.querySelectorAll('.sr-grp')];
+    const unsk = q => { const e = $(q); e && e.classList.remove('sk'); };
+    function reset() {
+      sr.classList.remove('phase2', 'end'); chips.innerHTML = ''; checks.innerHTML = '';
+      sr.querySelectorAll('.sr-plan b, .sr-plan .sr-g, .sr-av').forEach(e => e.classList.add('sk'));
+      grps.forEach((g, gi) => { g.classList.toggle('closed', gi > 0); g.querySelector('.sr-gh .sr-ic').classList.remove('ok'); g.querySelector('.c').textContent = '0/' + G[gi].rows.length;
+        g.querySelectorAll('.sr-row').forEach((r, ri) => { r.className = 'sr-row'; r.querySelector('.tx').textContent = G[gi].rows[ri][1]; }); });
+      tl.textContent = 'Reading'; tv.textContent = '0.0s'; count.textContent = '0/9'; nowA.textContent = 'MoonShot AI'; nowT.textContent = 'Opening yourstore.com';
     }
-    new ResizeObserver(size).observe(fit); size();
+    function start(gi, ri) { const r = grps[gi].querySelectorAll('.sr-row')[ri]; r.classList.add('on'); nowA.textContent = G[gi].rows[ri][0]; nowT.textContent = G[gi].rows[ri][1]; }
+    function done(gi, ri) {
+      const row = G[gi].rows[ri], r = grps[gi].querySelectorAll('.sr-row')[ri];
+      r.classList.remove('on'); r.classList.add('done'); r.querySelector('.tx').textContent = row[2];
+      const c = (ri + 1) + '/' + G[gi].rows.length; grps[gi].querySelector('.c').textContent = c; count.textContent = c;
+      if (gi === 0) chips.insertAdjacentHTML('beforeend', '<span>' + row[2] + '</span>');
+      else {
+        if (ri === 0) unsk('.sr-mk');
+        if (ri === 2) unsk('.sr-av');
+        if (ri === 4) { unsk('.sr-ph b'); unsk('.sr-g'); unsk('.sr-pay'); }
+        if (ri === 3 || ri === 5 || ri === 6) checks.insertAdjacentHTML('beforeend', '<div>' + row[2] + '</div>');
+      }
+    }
+    function endState() {
+      reset(); G[0].rows.forEach((_, i) => done(0, i)); grps[0].classList.add('closed'); grps[0].querySelector('.sr-gh .sr-ic').classList.add('ok');
+      grps[1].classList.remove('closed'); sr.classList.add('phase2'); G[1].rows.forEach((_, i) => done(1, i)); grps[1].querySelector('.sr-gh .sr-ic').classList.add('ok');
+      tl.textContent = 'Store details in'; tv.textContent = '15.0s'; nowA.textContent = 'HeyMoon'; nowT.textContent = 'Your plan is ready'; sr.classList.add('end');
+    }
+    if (navigator.webdriver || matchMedia('(prefers-reduced-motion: reduce)').matches) { endState(); return; }
+    let timers = [], tick = null, running = false;
+    const at = (ms, f) => timers.push(setTimeout(f, ms));
+    function run() {
+      running = true; timers.forEach(clearTimeout); timers = []; clearInterval(tick); reset();
+      const t0 = performance.now(), A = 1650;
+      tick = setInterval(() => { const s = Math.min((performance.now() - t0) / 1000, 15); tv.textContent = s.toFixed(1) + 's'; if (s >= 15) clearInterval(tick); }, 100);
+      G[0].rows.forEach((_, i) => { at(300 + i * A, () => start(0, i)); at(300 + i * A + A - 150, () => done(0, i)); });
+      const p2 = 15200;
+      at(p2, () => { clearInterval(tick); tv.textContent = '15.0s'; tl.textContent = 'Store details in'; grps[0].classList.add('closed'); grps[0].querySelector('.sr-gh .sr-ic').classList.add('ok'); grps[1].classList.remove('closed'); sr.classList.add('phase2'); count.textContent = '0/7'; });
+      const B = 2100;
+      G[1].rows.forEach((_, i) => { at(p2 + 600 + i * B, () => start(1, i)); at(p2 + 600 + i * B + B - 200, () => done(1, i)); });
+      const end = p2 + 600 + 7 * B;
+      at(end, () => { grps[1].querySelector('.sr-gh .sr-ic').classList.add('ok'); nowA.textContent = 'HeyMoon'; nowT.textContent = 'Your plan is ready'; sr.classList.add('end'); });
+      at(end + 6000, () => { running = false; if (visible) run(); });
+    }
+    let visible = false;
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible && !running) run(); }, { threshold: .35 }).observe(sr);
+    $('.sr-again').addEventListener('click', run);
+    reset();
   })();
   // Reveal sections as they scroll into view (skipped for reduced motion and automated renders).
   (function () {
